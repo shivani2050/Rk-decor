@@ -26,7 +26,7 @@ Phone: ${formData.phone}
 Service: ${formData.service}
 Message: ${formData.message}`;
 
-    const whatsappURL = `https://wa.me/YOUR_NUMBER?text=${encodeURIComponent(whatsappMessage)}`;
+    const whatsappURL = `https://wa.me/917827926261?text=${encodeURIComponent(whatsappMessage)}`;
 
     window.open(whatsappURL, "_blank");
   };
@@ -51,17 +51,20 @@ Message: ${formData.message}`;
           <div className="space-y-6 text-white">
             <div className="flex items-center gap-4">
               <Phone className="text-[#C6A36A]" />
-              <span>+91 YOUR PHONE NUMBER</span>
+              <a href="tel:+917827926261">
+  +91 7827926261
+</a>
             </div>
 
             <div className="flex items-center gap-4">
               <Mail className="text-[#C6A36A]" />
-              <span>your-email@example.com</span>
-            </div>
+<a href="mailto:krishnadecor840@gmail.com">
+  krishnadecor840@gmail.com
+</a>            </div>
 
             <div className="flex items-center gap-4">
               <MapPin className="text-[#C6A36A]" />
-              <span>Faridabad, Haryana</span>
+              <span>Dr. B. R. Ambedkar's Chowk, Ballabhgarh</span>
             </div>
           </div>
         </div>
