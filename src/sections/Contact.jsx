@@ -57,7 +57,7 @@ Message: ${formData.message}`;
               <Mail className="text-[#C6A36A]" />
               <a href="mailto:krishnadecor840@gmail.com">
                 krishnadecor840@gmail.com
-              </a>{" "}
+              </a>
             </div>
 
             <div className="flex items-center gap-4">
