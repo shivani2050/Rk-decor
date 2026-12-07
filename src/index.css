@@ -1,0 +1,29 @@
+
+@import "tailwindcss";
+
+:root {
+  --primary: #171715;
+  --gold: #C6A36A;
+  --beige: #EDE5D8;
+  --white: #FFFFFF;
+  --gray: #A7A39C;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--primary);
+  color: var(--white);
+  font-family: Arial, sans-serif;
+  min-width: 320px;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
