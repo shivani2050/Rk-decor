@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Phone, Mail, MapPin, Send } from "lucide-react";
 
@@ -44,23 +43,22 @@ Message: ${formData.message}`;
           </h2>
 
           <p className="mb-10 leading-7 text-[#A7A39C]">
-            Have a ceiling or interior design project in mind?
-            Contact RK Decor to discuss your requirements.
+            Have a ceiling or interior design project in mind? Contact RK Decor
+            to discuss your requirements.
           </p>
 
           <div className="space-y-6 text-white">
             <div className="flex items-center gap-4">
               <Phone className="text-[#C6A36A]" />
-              <a href="tel:+917827926261">
-  +91 7827926261
-</a>
+              <a href="tel:+917827926261">+91 7827926261</a>
             </div>
 
             <div className="flex items-center gap-4">
               <Mail className="text-[#C6A36A]" />
-<a href="mailto:krishnadecor840@gmail.com">
-  krishnadecor840@gmail.com
-</a>            </div>
+              <a href="mailto:krishnadecor840@gmail.com">
+                krishnadecor840@gmail.com
+              </a>{" "}
+            </div>
 
             <div className="flex items-center gap-4">
               <MapPin className="text-[#C6A36A]" />
