@@ -62,7 +62,7 @@ Message: ${formData.message}`;
 
             <div className="flex items-center gap-4">
               <MapPin className="text-[#C6A36A]" />
-              <span>Dr. B. R. Ambedkar's Chowk, Ballabhgarh</span>
+              <span>Mansha Vega Street, Bathola, Bhataula Village, Sector 82, Faridabad, Haryana 121007</span>
             </div>
           </div>
         </div>
